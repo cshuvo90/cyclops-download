@@ -1,8 +1,8 @@
 # Privacy policy
 
-Cyclops 4.1.0 for Windows. Last updated: 28 December 2026.
+Cyclops 4.1.0 for Windows. Last updated: 29 December 2026.
 
-Published by the GitHub account [cshuvo90](https://github.com/cshuvo90). Questions: [open an issue](https://github.com/cshuvo90/cyclops/issues). Issues are public, so leave private details, chats and keys out of them.
+Published by the GitHub account [cshuvo90](https://github.com/cshuvo90). Questions: [open an issue](https://github.com/cshuvo90/cyclops-download/issues). Issues are public, so leave private details, chats and keys out of them.
 
 ## In short
 

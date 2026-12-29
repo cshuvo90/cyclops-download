@@ -1,8 +1,8 @@
 # Terms of use
 
-Cyclops 4.1.0 for Windows. Last updated: 28 December 2026.
+Cyclops 4.1.0 for Windows. Last updated: 29 December 2026.
 
-Published by the GitHub account [cshuvo90](https://github.com/cshuvo90) ("the publisher"). Questions: [open an issue](https://github.com/cshuvo90/cyclops/issues). By using Cyclops you agree to these terms. If you do not agree, do not use it.
+Published by the GitHub account [cshuvo90](https://github.com/cshuvo90) ("the publisher"). Questions: [open an issue](https://github.com/cshuvo90/cyclops-download/issues). By using Cyclops you agree to these terms. If you do not agree, do not use it.
 
 ## Who may use it
 
@@ -11,7 +11,7 @@ You must be 18 or older. Some models that Cyclops can use are uncensored: they c
 ## What you may do
 
 - You may download Cyclops and use it free of charge, privately and at work.
-- The source code is public so that you can look at it. All other rights stay with the publisher. Ask before you change, sell or publish it, except where the law or GitHub's terms allow it.
+- All other rights stay with the publisher. Ask before you change, sell or publish it, except where the law or GitHub's terms allow it.
 - Parts made by others, such as Python, its packages, highlight.js, marked and the Noto font, keep their own licences. Nothing here limits the rights those licences give you.
 
 ## Costs
