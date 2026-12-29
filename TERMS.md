@@ -1,6 +1,6 @@
 # Terms of use
 
-Cyclops 4.0.1 for Windows. Last updated: 28 December 2026.
+Cyclops 4.1.0 for Windows. Last updated: 28 December 2026.
 
 Published by the GitHub account [cshuvo90](https://github.com/cshuvo90) ("the publisher"). Questions: [open an issue](https://github.com/cshuvo90/cyclops/issues). By using Cyclops you agree to these terms. If you do not agree, do not use it.
 
