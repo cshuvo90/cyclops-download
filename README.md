@@ -1,10 +1,10 @@
 # Cyclops
 
-Your own AI assistant for this PC. Models can run on your own graphics card, free of charge. Web search and online models use the internet. Start it with `Cyclops-4.1.0-portable.exe`.
+Your own AI assistant for this PC. Models can run on your own graphics card, free of charge. Web search and online models use the internet. Start it with `Cyclops-4.1.1-portable.exe`.
 
 ## Portable version
 
-1. Download `Cyclops-4.1.0-portable.exe` from **Releases** and put it into a folder of your own, such as Documents. It needs a 64-bit Windows 10 or 11, Microsoft Edge WebView2 (most PCs have it) and 2 GB of free space.
+1. Download `Cyclops-4.1.1-portable.exe` from **Releases** and put it into a folder of your own, such as Documents. It needs a 64-bit Windows 10 or 11, Microsoft Edge WebView2 (most PCs have it) and 2 GB of free space.
 2. Start it. Windows may say that it does not know this program, because the file is not signed: **More info**, **Run anyway**.
 3. The first start takes a little longer: Cyclops unpacks itself into the folder `Cyclops` beside the file. Keep the two together. To move Cyclops, close it and move both.
 
@@ -84,7 +84,7 @@ With **Full access**, Cyclops changes and deletes files and folders without aski
 
 ## Big models
 
-- **With a key**: Settings, **Big models**, pick a service, paste the key. You pay that service per use. **Hostinger AI Router** uses your Hostinger Credits.
+- **With a key**: Settings, **Big models**, pick a service, paste the key. You pay that service per use. For a service that is not in the list, choose **Another service** and enter its address; you can add as many as you like. **Hostinger AI Router** uses your Hostinger Credits.
 - **On your Hostinger server**: Settings, **Big models**. Enter the address and password from Hostinger once. The first time, press **First time? Set up this server**. Cyclops looks up the graphics card by itself and offers only what fits it. Choose the model, then **Install and connect**. Later, press **Connect**. Hostinger bills the server until you delete it **in Hostinger**: Disconnect in Cyclops does not stop the bill.
 
 ## Where things are
